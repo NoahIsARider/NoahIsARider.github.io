@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdf6e3">
+<script>
+/* paper / night. Paper is the page's own default; a reader's choice from the
+   moon is remembered under "nc-theme" and follows them across every page of
+   this site, /cv/ and /noahchou/ included. Nothing is saved yet, nothing
+   changes: the page stays on paper, exactly as it was. */
+(function(){var t="";try{t=localStorage.getItem("nc-theme")||""}catch(e){}
+if(t==="dark")document.documentElement.setAttribute("data-theme","dark")})();
+</script>
+<title>noahisarider — key</title>
+<meta name="description" content="noahisarider — PGP public key">
+<meta name="author" content="Noah Chou">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="pgpkey" href="/pgp.asc">
+<link rel="canonical" href="https://noahisarider.github.io/key.html">
+<link rel="icon" type="image/png" href="/static/assets/logo.png">
+<style>:root{--paper:#fdf6e3;--ink:#111;--dim:#657b83;--rule:#eee8d5;--hi:#eee8d5;--card:#e9e6e1;--measure:33em;--indent:17%;
+--sans:"Helvetica Neue",Helvetica,Inter,"Segoe UI",Arial,sans-serif;color-scheme:light}
+html[data-theme=dark]{--paper:#002b36;--ink:#93a1a1;--dim:#839496;--rule:#10404d;--hi:#073642;--card:#073642;color-scheme:dark}
+html[data-theme=dark] .now,html[data-theme=dark] .share{--dim:#8d9fa1}
+*{box-sizing:border-box}
+html,body{background:var(--paper);margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);font-size:17px;line-height:1.06;letter-spacing:-.012em;
+-webkit-font-smoothing:antialiased}
+.page{display:flex;flex-direction:column;min-height:100vh}
+a{color:inherit;text-decoration:none}
+a:hover{background:var(--hi)}
+.mast{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--paper);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:22px 26px 0}
+.mast .nav{display:flex;gap:18px;font-size:17px}
+.brand{display:flex;align-items:baseline;gap:14px;font-size:22px}
+.lang{position:absolute;bottom:0;left:calc(var(--indent) + 26px);font-size:17px;color:var(--dim);white-space:nowrap}
+.lang a{color:var(--dim)}
+.lang a:hover{background:var(--hi);color:var(--ink)}
+.lang .cur{color:var(--ink)}
+.lang .sep{color:var(--dim);opacity:.45}
+.main{flex:1;margin:144px 0 0 var(--indent);max-width:var(--measure);padding:0 26px 120px}
+.lede{margin:0 0 26px;line-height:1.28}
+.sec{text-transform:uppercase;margin:80px 0 28px}
+.row{margin:0 0 26px}
+.row h2,.row h3{margin:0;font-size:17px;font-weight:400;line-height:1.06;letter-spacing:inherit;position:relative}
+.row h2:before,.row h3:before{content:"\2014";position:absolute;left:-1.3em}
+.meta{color:var(--dim)}
+.desc{margin:0;max-width:var(--measure)}
+.entry{margin:0 0 34px}
+.entry h3{margin:0;font-size:17px;font-weight:400;position:relative}
+.entry h3:before{content:"\2014";position:absolute;left:-1.3em}
+.entry .desc{margin:0}
+.sub{margin:12px 0 0 4px;padding:0 0 0 26px;border-left:1px solid var(--rule);list-style:none}
+.sub li{margin:0 0 7px;position:relative}
+.sub li:before{content:"\2014";position:absolute;left:-1.3em}
+.links{margin:0 0 26px;padding:0;list-style:none}
+.links li{position:relative}
+.links li:before{content:"\2014";position:absolute;left:-1.3em}
+.links a,.sub a,.desc a{text-decoration:underline;text-underline-offset:2px}
+.foot{display:flex;flex-wrap:wrap;gap:26px;padding:0 26px 22px;color:var(--dim)}
+@media (max-width:820px){:root{--indent:0%}.main{margin-top:132px}.mast{flex-direction:column;align-items:flex-start;gap:8px}
+.sec,.lede{margin-top:72px}.lang{position:static;margin:0}}
+.tt{display:inline-flex;align-items:center;gap:7px;font:inherit;letter-spacing:inherit;color:var(--dim);background:none;border:0;padding:0;cursor:pointer}
+.tt:hover{color:var(--ink);background:var(--hi)}
+.tt:focus-visible{outline:2px solid var(--dim);outline-offset:3px}
+.tt .ic{width:16px;height:16px;flex:0 0 auto;display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tt .sun{display:none}
+html[data-theme=dark] .tt .moon{display:none}
+html[data-theme=dark] .tt .sun{display:block}
+@media (max-width:820px){.nav{flex-wrap:wrap;row-gap:6px}}
+:root{--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.sec{font-size:17px;font-weight:400;line-height:1.06}
+.main .desc{line-height:1.42;margin:0 0 22px}
+.main a:focus-visible{outline:2px solid var(--dim);outline-offset:3px}
+.fg{margin:34px 0 28px;padding:0 0 0 26px;border-left:1px solid var(--rule)}
+.fg-lbl{color:var(--dim);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;line-height:1.2}
+.fg-val{font-family:var(--mono);font-size:18px;line-height:1.6;letter-spacing:.01em;white-space:nowrap;user-select:all}
+.fg-meta{color:var(--dim);font-size:13px;line-height:1.4;margin:12px 0 0}
+.hd2{color:var(--dim);font-size:13px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;margin:46px 0 16px;line-height:1.2}
+pre.key,pre.cmd{margin:0 0 24px;padding:0 0 0 26px;border-left:1px solid var(--rule);
+font-family:var(--mono);font-size:12px;line-height:1.72;letter-spacing:0;white-space:pre;
+overflow-x:auto;color:var(--ink);user-select:all}
+.mono{font-family:var(--mono);font-size:.92em}
+@media (max-width:820px){pre.key,pre.cmd{white-space:pre-wrap;overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="mast">
+<div class="brand">
+<a href="/">noahisarider</a>
+</div>
+<div class="nav">
+<a href="/research.html">Research</a>
+<a href="/projects.html">Projects</a>
+<a href="/sites.html">Sites</a>
+<a href="/writing.html">Writing</a>
+<a href="/now.html">Now</a>
+<a href="https://noahisarider.github.io/cv/">CV</a>
+<button class="tt" id="theme" type="button" aria-pressed="false" aria-label="night" data-to-dark="night" data-to-light="day" title="night"><svg class="ic moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8Z"/></svg><svg class="ic sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.4M12 19v2.4M2.6 12H5M19 12h2.4M5.6 5.6 7.3 7.3M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg><span class="tt-t">night</span></button>
+</div>
+</div>
+<div class="main">
+<h1 class="sec">Key</h1>
+<p class="desc">You found the door.</p>
+<p class="desc">This is the key I use for encrypted mail and files. Only I can read what is encrypted to it.</p>
+
+<div class="fg">
+<div class="fg-lbl">fingerprint</div>
+<div class="fg-val">696A 9260 2CEC 88CB 0E00<br>CD62 4CFE C6E4 08A9 17CF</div>
+<div class="fg-meta">ed25519 &middot; made 2026-12-17 &middot; good until 2028-12-16</div>
+</div>
+
+<p class="desc"><a href="/pgp.asc" download>pgp.asc</a> <span class="meta">plain text, 664 bytes</span></p>
+
+<h2 class="hd2">public key</h2>
+<pre class="key">-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEayNWQxYJKwYBBAHaRw8BAQdAvOWo5jwVPYvBgBjS9B9cIc8YLR0BlM7KUP5c
+hhMpT4i0JW5vYWhpc2FyaWRlciA8bm9haGNob3UyMDA1QGdtYWlsLmNvbT6IlgQT
+FgoAPhYhBGlqkmAs7IjLDgDNYkz+xuQIqRfPBQJrI1ZDAhsDBQkDwmcABQsJCAcC
+BhUKCQgLAgQWAgMBAh4BAheAAAoJEEz+xuQIqRfPC/wBAOd9fAfmPY9Ejz5Kwxxz
+dZJftu5EUwwZZdpI2zg8NSPOAP9zqq5ApvRPX7zl62Y16x7pOUrHI7RyUMH0lYvX
+wWJgA7g4BGsjVkQSCisGAQQBl1UBBQEBB0AVGM/FGdgyu8PaeF9j0pxxK1LqiG4l
+1RZ7zjsZc9vaEAMBCAeIfgQYFgoAJhYhBGlqkmAs7IjLDgDNYkz+xuQIqRfPBQJr
+I1ZEAhsMBQkDwmcAAAoJEEz+xuQIqRfPlV0BANX5yw3RnUrvNjfA3hYtFOS6F9ku
+FZ0thfWVClyI3RdRAQDOBCCjcUQCFdJ6LjB1dqEJ2/T/gDD0H6BAtLGAOUzpBw==
+=WXzs
+-----END PGP PUBLIC KEY BLOCK-----</pre>
+
+<h2 class="hd2">how to write to me</h2>
+<pre class="cmd">gpg --import pgp.asc
+gpg --fingerprint 696A92602CEC88CB0E00CD624CFEC6E408A917CF
+gpg -e -a --trust-model always -r noahchou2005@gmail.com letter.txt</pre>
+
+<p class="desc">The last line writes <span class="mono">letter.txt.asc</span>. In it, <span class="mono">-e</span> encrypts, <span class="mono">-a</span> keeps the result as text, <span class="mono">-r</span> names the recipient, and <span class="mono">--trust-model always</span> lets gpg use the key whose fingerprint you checked above. Send the file to <a href="mailto:noahchou2005@gmail.com">noahchou2005@gmail.com</a>, or paste its contents into any message.</p>
+
+<p class="desc">No gpg? Kleopatra on Windows takes the same file and encrypts to the same key.</p>
+
+<p class="desc">Compare the fingerprint before you trust a copy of the key. Names and addresses in a key are just labels anyone can type. The fingerprint cannot be.</p>
+</div>
+
+<div class="foot">
+<span><a href="mailto:noahchou2005@gmail.com">noahchou2005@gmail.com</a></span>
+<span><a href="https://github.com/NoahIsARider">github.com/NoahIsARider</a></span>
+</div>
+</div>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("theme");if(!b)return;
+function paint(){var d=r.getAttribute("data-theme")==="dark",w=b.getAttribute(d?"data-to-light":"data-to-dark");
+b.querySelector(".tt-t").textContent=w;b.title=w;b.setAttribute("aria-label",w);b.setAttribute("aria-pressed",d?"true":"false");
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d?"#002b36":"#fdf6e3");}
+b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";
+if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");
+try{localStorage.setItem("nc-theme",d?"light":"dark")}catch(e){}paint()});paint()})();
+</script>
+</body>
+</html>
+
